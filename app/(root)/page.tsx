@@ -207,26 +207,26 @@ const HomePage = () => {
                 <div className="flex flex-col md:flex-row gap-8 w-full ">
                     <div className="flex flex-col md:w-1/3 p-2 md:p-4  bg-gray-100 rounded-2xl space-y-6">
                         <Image src="/left.jpg" alt="community" width={363} height={252} className="object-contain rounded-lg"/>
-                        <span className="text-lg md:text-2xl text-[#527FFF]">Amaka's Journey</span>
+                        <span className="text-lg md:text-2xl text-[#527FFF]">Amaka&apos;s Journey</span>
                         <p className="text-pretty"> From struggling secondary school student to medical doctor, thanks to our schorlaship. Now giving back by mentoring other students.</p>
                         <hr className="border-gray-300 broder-2"/>
-                        <span className="text-xs md:text-sm">Impact: First graduate in her family, now supports three siblings' education</span>
+                        <span className="text-xs md:text-sm">Impact: First graduate in her family, now supports three siblings&apos; education</span>
                     </div>
                     
                     <div className="flex flex-col md:w-1/3 p-2 md:p-4  bg-gray-100 rounded-2xl space-y-6">
                         <Image src="/left.jpg" alt="community" width={363} height={252} className="object-contain rounded-lg"/>
-                        <span className="text-lg md:text-2xl text-[#527FFF]">Amaka's Journey</span>
+                        <span className="text-lg md:text-2xl text-[#527FFF]">Amaka&apos;s Journey</span>
                         <p className="text-pretty"> From struggling secondary school student to medical doctor, thanks to our schorlaship. Now giving back by mentoring other students.</p>
                         <hr className="border-gray-300 broder-2"/>
-                        <span className="text-xs md:text-sm">Impact: First graduate in her family, now supports three siblings' education</span>
+                        <span className="text-xs md:text-sm">Impact: First graduate in her family, now supports three siblings&apos; education</span>
                     </div>
 
                     <div className="flex flex-col md:w-1/3 p-2 md:p-4  bg-gray-100 rounded-2xl space-y-6">
                         <Image src="/left.jpg" alt="community" width={363} height={252} className="object-contain rounded-lg"/>
-                        <span className="text-lg md:text-2xl text-[#527FFF]">Amaka's Journey</span>
+                        <span className="text-lg md:text-2xl text-[#527FFF]">Amaka&apos;s Journey</span>
                         <p className="text-pretty"> From struggling secondary school student to medical doctor, thanks to our schorlaship. Now giving back by mentoring other students.</p>
                         <hr className="border-gray-300 broder-2"/>
-                        <span className="text-xs md:text-sm">Impact: First graduate in her family, now supports three siblings' education</span>
+                        <span className="text-xs md:text-sm">Impact: First graduate in her family, now supports three siblings&apos; education</span>
                     </div>
                 </div>
             </div>
